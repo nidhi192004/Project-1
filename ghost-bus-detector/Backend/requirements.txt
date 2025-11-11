@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+aiohttp
+python-dotenv
+redis
+protobuf
+gtfs-realtime-bindings
+
